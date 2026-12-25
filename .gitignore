@@ -1,0 +1,66 @@
+# Local credentials and environment overrides
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.secret
+*.secrets
+credentials.json
+secrets.json
+secrets.yaml
+secrets.yml
+local.settings.json
+
+# Keys, certificates with private keys, SSH credentials
+*.pem
+*.key
+*.pfx
+*.p12
+*.ppk
+id_rsa
+id_ed25519
+
+# Azure and other local CLI/session data
+.azure/
+.azcopy/
+.kube/
+.azuredevops/
+.aws/
+
+# Terraform state, plan files, caches and real variables
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan
+plan.out
+crash.log
+crash.*.log
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+!*.tfvars.json.example
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+# Keep .terraform.lock.hcl in version control.
+
+# Unredacted capture/output folders (commit only reviewed sanitized evidence)
+raw-evidence/
+evidence-private/
+private-output/
+*.log
+
+# Local tool and editor caches
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
