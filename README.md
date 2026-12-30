@@ -9,13 +9,13 @@ Personal learning portfolio for Azure infrastructure administration and AZ-104 p
 - [Progress tracker](PROGRESS.md): tracks actual documentation, execution and validation separately.
 - [Lab template](templates/lab-template.md) and [incident template](templates/incident-template.md): formats for reproducible, safe exercises.
 
-**Baseline:** 0 of 50 labs validated, 0 of 12 scenarios validated, 0 of 5 projects validated. All entries are planned; no Azure resources have been deployed or tested as part of the repository foundation.
+**Baseline:** 0 of 50 labs validated, 0 of 12 scenarios validated, 0 of 5 projects validated. One lab (L01-02) is documented but untested; all other entries are planned; no Azure resources have been deployed or tested as part of the repository foundation.
 
 ## Learning roadmap
 
 | Module | Focus | Planned labs | Status |
 |---|---|---:|---|
-| [Identity and governance](01-identity-governance/README.md) | Entra ID, RBAC, Azure Policy, locks and tags | 6 | Planned |
+| [Identity and governance](01-identity-governance/README.md) | Entra ID, RBAC, Azure Policy, locks and tags | 6 | Partial: 1 documented (untested) |
 | [Networking](02-networking/README.md) | VNets, subnets, NSGs, peering, DNS and connectivity | 8 | Planned |
 | [Compute](03-compute/README.md) | VM provisioning, disks, availability and patching | 9 | Planned |
 | [Storage](04-storage/README.md) | Storage accounts, Azure Files, Blob, SAS and access controls | 7 | Planned |
