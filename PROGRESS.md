@@ -1,6 +1,6 @@
 # Lab progress tracker
 
-**Initial baseline**: no documented executions or validated labs, scenarios or projects. Repository foundation changes do not count as lab execution. Update only after verifiable work.
+**Current status**: 2 labs documented (untested); no documented executions or validated labs, scenarios or projects. Repository foundation changes do not count as lab execution. Update only after verifiable work.
 
 | Work type | Planned target | Validated |
 |---|---:|---:|
@@ -27,8 +27,8 @@ See the [roadmap](ROADMAP.md) for scope and intended checks, and the [lab templa
 
 | ID | Lab | Status | Actual result / evidence / date |
 |---|---|---|---|
-| L01-01 | Entra users, groups and lifecycle | Planned | — |
-| L01-02 | RBAC scopes and access investigation | Planned | — |
+| L01-01 | Entra users, groups and lifecycle | Documented (untested) | [Instructions](01-identity-governance/L01-01-entra-id/README.md); no execution evidence |
+| L01-02 | RBAC scopes and access investigation | Documented (untested) | [Instructions](01-identity-governance/L01-02-rbac/README.md); no execution evidence |
 | L01-03 | Resource groups, tags and locks | Planned | — |
 | L01-04 | Policy and compliance | Planned | — |
 | L01-05 | Management groups and subscriptions | Planned | — |
